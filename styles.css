@@ -1,0 +1,23 @@
+/* Dream be real theme (purple on black, from the logo) */
+:root {
+  --bg: #12101a;
+  --text: #efeaf7;
+  --muted: #a99dc2;
+  --card-bg: #1d1929;
+  --header-bg: #171422;
+  --border: #332b47;
+  --accent: #8b5cf6;
+  --on-accent: #ffffff;
+  --focus: #c4b5fd;
+  --tag-bg: #2a2340;
+  --tag-text: #c4b5fd;
+  --notice-bg: #1f1a30;
+  --badge-bg: #8b5cf6;
+  --badge-text: #ffffff;
+  --star: #fbbf24;
+  --p-free-bg: #20342a; --p-free-text: #6ee7a0;
+  --p-freemium-bg: #2a2340; --p-freemium-text: #c4b5fd;
+  --p-limits-bg: #3a3020; --p-limits-text: #fbbf24;
+  --p-trial-bg: #3a2226; --p-trial-text: #fb9a9a;
+  --p-unverified-bg: #262233; --p-unverified-text: #a99dc2;
+}
